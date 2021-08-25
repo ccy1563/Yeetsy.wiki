@@ -1,4 +1,4 @@
-## MVP List ##
+# MVP List #
 * Metssy is a clone of Etsy - an e-commerce site that allow users to sell what they make. It's like amazon except you sell what you make!
 
 ## 1. Hosting on Heroku (0.5 days) ##
