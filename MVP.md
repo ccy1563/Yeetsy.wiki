@@ -13,12 +13,12 @@
 Users should be able to see a selection of products that can be clicked and be led to the product page
 Does not need to be logged in
 
-## 4. Buy it now or add to cart (2 days) ##
+## 4. Buy it now or Add to cart (2 days) ##
 * Users will be asked to log in if not logged in during checkout
 * Users that choose buy it now will be led to the checkout
 * Users that choose add to cart will add the item to the cart where more items can be added before check out
 
-## 5. 5 star rating/review (2 days) ##
+## 5. 5 star rating/Review (2 days) ##
 * Users will be able to give a rating for a product they purchased as well as provide a more detailed review below the rating
 * Users must be logged in
 
