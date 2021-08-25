@@ -10,7 +10,7 @@
 * Users can make searches of goods and sellers without logging in.
 
 ## 3. Homepage/View Product (2 days) ##
-Users should be able to see a selection of products that can be clicked and be led to the product page
+* Users should be able to see a selection of products that can be clicked and be led to the product page
 Does not need to be logged in
 
 ## 4. Buy it now/Add to cart (2 days) ##
