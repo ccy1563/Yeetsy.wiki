@@ -44,7 +44,7 @@
 * index on seller_id
 * buyer_id references users
 
-## cart_product
+## Cart_product
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
