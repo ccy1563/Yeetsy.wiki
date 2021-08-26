@@ -37,6 +37,7 @@
 | name        | string    | not null                       |
 | price       | integer   | not null                       |
 | description | text      | not null                       |
+| rating      | float     | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 | buyer_id   | integer   | not null, indexed, primary key |
