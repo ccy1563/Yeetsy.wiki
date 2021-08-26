@@ -26,6 +26,9 @@
 | user_id     | integer   | not null, indexed, primary key |
 | product_id  | integer   | not null, indexed, primary key |
 
+* index on user_id
+* index product_id
+
 ## Review
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
