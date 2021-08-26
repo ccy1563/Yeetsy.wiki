@@ -23,11 +23,12 @@
 | description | text      | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
-| user_id     | integer   | not null, indexed, primary key |
+| seller_id     | integer   | not null, indexed, primary key |
 | product_id  | integer   | not null, indexed, primary key |
 
 * index on user_id
 * index product_id
+* seller_id references users
 
 ## Review
 | column name | data type | details                        |
@@ -38,7 +39,22 @@
 | description | text      | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
-| seller_id   | integer   | not null, indexed, primary key |
+| buyer_id   | integer   | not null, indexed, primary key |
 
 * index on seller_id
+* buyer_id references users
 
+## cart_product
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| quantity    | integer   | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+| buyer_id     | integer   | not null, indexed, primary key |
+| product_id  | integer   | not null, indexed, primary key |
+
+* index on user_id
+* index product_id
+* buyer_id references users
+* product_id references products
