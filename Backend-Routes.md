@@ -1,7 +1,7 @@
 ## HTML ##
 * GET /StaticPagesController#root
 
-<mark>Users</mark>
+## Users ##
 * GET /api/users - returns the user information when searched
 * POST /api/users - sign up
 
