@@ -13,3 +13,8 @@
 * GET /api/products - returns relevant products
 * GET /api/products/:id - returns a product
 
+## Reviews ##
+* POST /api/products/:product_id/ - creates a review
+
+## Cart_Products ##
+
