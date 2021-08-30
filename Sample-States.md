@@ -104,6 +104,16 @@
             product_id: 2,
          }
       }
+	session: {
+		currentUser: 1
+	},
+	ui: {
+		modalOpen: true
+	},
+	errors: {
+		login: [Invalid credentials],
+                reviewSubmit: [Invalid review]
+	}
    }
 }
 ```
