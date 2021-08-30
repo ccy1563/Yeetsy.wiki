@@ -1,6 +1,11 @@
 ```js
 {
-entities: {
-
+   entities: {
+      user: {
+         firstname:
+         lastname:
+         username:
+      }
+   }
 }
 ```
