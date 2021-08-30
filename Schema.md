@@ -26,7 +26,6 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 | seller_id   | integer   | not null, indexed, primary key |
-| product_id  | integer   | not null, indexed, primary key |
 
 * index on user_id
 * index product_id
