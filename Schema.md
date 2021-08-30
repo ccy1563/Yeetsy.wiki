@@ -35,8 +35,7 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
-| name        | string    | not null                       |
-| price       | integer   | not null                       |
+| title       | string    | not null                       |
 | description | text      | not null                       |
 | rating      | float     | not null                       |
 | created_at  | datetime  | not null                       |
