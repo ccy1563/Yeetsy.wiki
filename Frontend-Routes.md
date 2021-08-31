@@ -16,14 +16,22 @@
    * `Splash`
 * `/products/:productId`
    * `ProductShow`
+   * `ProductIndex`
+      * `ProductIndexItem`
+   * `ProductForm`
+* `/reviews/:reviewId`
+   * `ReviewShow`
+   * `ReviewIndex`
+      * `ReviewIndexItem`
 
 ## `if logged in:`
 * `/ (exact)`
    * `Splash`
 * /home
    * `Splash`
-* /cart
-   * 
-
-
-not done, reviewing a few things before finishing
+* `/reviews/:reviewId`
+   * `ReviewForm`
+* `/cart/:cartId`
+   * `CartIndex`
+      * `CartIndexItem`
+   * `CartForm`
