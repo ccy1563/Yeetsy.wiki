@@ -5,12 +5,15 @@
          * NavLinks
       [ Main Component ]
 
-* `/`
-   * `Splash`
+## `If not logged in:`
 * `/login`
    * `SessionForm`
 * `/signup`
    * `SessionForm`
+
+## `Either`
+* `/`
+   * `Splash`
 * `/products/:productId`
    * `ProductShow`
 * /cart
