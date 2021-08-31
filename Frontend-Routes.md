@@ -16,6 +16,14 @@
    * `Splash`
 * `/products/:productId`
    * `ProductShow`
+
+## `if logged in:`
+* `/ (exact)`
+   * `Splash`
+* /home
+   * `Splash`
 * /cart
+   * 
+
 
 not done, reviewing a few things before finishing
