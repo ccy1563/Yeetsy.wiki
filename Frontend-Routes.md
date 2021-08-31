@@ -27,7 +27,7 @@
 ## `if logged in:`
 * `/ (exact)`
    * `Splash`
-* /home
+* `/home`
    * `Splash`
 * `/reviews/:reviewId`
    * `ReviewForm`
