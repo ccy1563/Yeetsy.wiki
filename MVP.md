@@ -8,15 +8,16 @@
 * Users can use a demo login with full access to the site rather than creating a new account
 * Users cannot use certain features without logging in (selling, comment/review)
 * Users can make searches of goods and sellers without logging in.
+* Users should be able to see a selection of products from this homepage
+* Products can be clicked and redirects to the product page (product listings)
 
 ## 3. Product Listings (2 days) ##
-* Users should be able to see a selection of products 
-* Products can be clicked and redirects to the product page
 * Does not need to be logged in
+* Users can have miscellaneous options for each item as additional features on the product page such as:
+   * Dropdown for color
+   * Textarea for name of recipient
+   * Etc...
 * Possible additional features:
-   * Users can have miscellaneous options for each item as additional features on the product page such as:
-      * Dropdown for color
-      * Textarea for name of recipient
    * Users that choose buy it now will be led to the checkout
    * Users that choose add to cart will add the item to the cart where more items can be added before check out
 
