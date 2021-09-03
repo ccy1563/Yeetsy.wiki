@@ -5,7 +5,8 @@
 ## `users`
 * `GET /api/users/:id` - returns the user's information when searched
 * `POST /api/users` - sign up to create a new user
-* `DELETE /api/users/` - Delete a user
+* `DELETE /api/users` - Delete a user
+* `GET /api/users/search/` - search for users that match the search
 
 ## `session`
 * `POST /api/session` - log in a user
@@ -14,11 +15,12 @@
 ## `products`
 * `GET /api/products` - returns all products
 * `GET /api/products/:id` - returns a product's show page (the product listing)
+* `GET /api/products/search/` - search for products that match the search
 
 ## `reviews`
-* `GET /api/reviews/:id/` - gets a specific review for a specific product
-* `POST /api/reviews/:id/` - creates a review for a specific product
-* `PATCH /api/reviews/:id/` - edits a specific review
+* `GET /api/reviews/:id` - gets a specific review for a specific product
+* `POST /api/reviews/:id` - creates a review for a specific product
+* `PATCH /api/reviews/:id` - edits a specific review
 * `DELETE /api/reviews/:id` - deletes a specific review
 
 ## `cart_products`
