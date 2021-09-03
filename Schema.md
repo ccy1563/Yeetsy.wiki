@@ -29,15 +29,15 @@
 * index product_id
 
 ## `review`
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| title       | string    | not null                       |
-| description | text      | not null                       |
-| rating      | integer   | not null                       |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
-| product_id  | integer   | not null, indexed, foreign key |
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `title`      | string    | not null                       |
+| `description`| text      | not null                       |
+| `rating`     | integer   | not null                       |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+| `product_id` | integer   | not null, indexed, foreign key |
 
 * index on seller_id
 * buyer_id references users
@@ -46,11 +46,11 @@
 ## `cart_product`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| quantity    | integer   | not null                       |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
-| product_id  | integer   | not null, indexed, foreign key |
+| `id`        | integer   | not null, primary key          |
+| `quantity`  | integer   | not null                       |
+| `created_at`| datetime  | not null                       |
+| `updated_at`| datetime  | not null                       |
+| `product_id`| integer   | not null, indexed, foreign key |
 
 * index on user_id
 * index product_id
