@@ -1,6 +1,7 @@
 ## `HTML`
 * `GET /` `StaticPagesController#root`
 
+## `API Endpoints`
 ## `Users`
 * `GET /api/users` - returns the user information when searched
 * `POST /api/users` - sign up
