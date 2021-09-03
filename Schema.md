@@ -39,6 +39,7 @@
 | rating      | integer   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+| product_id  | integer   | not null, indexed, foreign key |
 
 * index on seller_id
 * buyer_id references users
