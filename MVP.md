@@ -12,12 +12,13 @@
 ## 3. Product Listings (2 days) ##
 * Users should be able to see a selection of products 
 * Products can be clicked and redirects to the product page
-* Users can have miscellaneous options for each item as additional features on the product page such as:
-   * Dropdown for color
-   * Textarea for name of recipient
-* Users that choose buy it now will be led to the checkout
-* Users that choose add to cart will add the item to the cart where more items can be added before check out
 * Does not need to be logged in
+* Possible additional features:
+   * Users can have miscellaneous options for each item as additional features on the product page such as:
+      * Dropdown for color
+      * Textarea for name of recipient
+   * Users that choose buy it now will be led to the checkout
+   * Users that choose add to cart will add the item to the cart where more items can be added before check out
 
 ## 4. Shopping Cart (2 days) ##
 * Products can be added to shopping cart regardless of login status
