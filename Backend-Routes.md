@@ -16,9 +16,10 @@
 * `GET /api/products/:id` - returns a product's show page (the product listing)
 
 ## `Reviews`
-* `GET /api/reviews/:id/` - gets a review for a specific product
+* 'GET /api/products/:product_id/reviews/` - gets back all reviews for a specific product
+* `GET /api/reviews/:id/` - gets a specific review for a specific product
 * `POST /api/reviews/:id/` - creates a review for a specific product
-* `PATCH /api/reviews/:id` - edits a review
+* `PATCH /api/reviews/:id/` - edits a review
 * `DELETE /api/reviews/:id` - deletes a review
 
 ## `Cart_Products`
