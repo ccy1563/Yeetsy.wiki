@@ -20,11 +20,11 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | name        | string    | not null                       |
-| price       | integer   | not null                       |
+| price       | float     | not null                       |
 | description | text      | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
-| seller_id   | integer   | not null, indexed, primary key |
+| seller_id   | integer   | not null, indexed, foreign key |
 
 * index on user_id
 * index product_id
@@ -36,10 +36,9 @@
 | id          | integer   | not null, primary key          |
 | title       | string    | not null                       |
 | description | text      | not null                       |
-| rating      | float     | not null                       |
+| rating      | integer   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
-| buyer_id   | integer   | not null, indexed, primary key |
 
 * index on seller_id
 * buyer_id references users
@@ -51,8 +50,7 @@
 | quantity    | integer   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
-| buyer_id     | integer   | not null, indexed, primary key |
-| product_id  | integer   | not null, indexed, primary key |
+| product_id  | integer   | not null, indexed, foreign key |
 
 * index on user_id
 * index product_id
