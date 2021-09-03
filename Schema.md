@@ -25,8 +25,8 @@
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
-* index on user_id
-* index product_id
+* index on `user_id`
+* index on `product_id`
 
 ## `review`
 | column name  | data type | details                        |
@@ -39,9 +39,8 @@
 | `updated_at` | datetime  | not null                       |
 | `product_id` | integer   | not null, indexed, foreign key |
 
-* index on seller_id
-* buyer_id references users
-* product_id references products
+* index on `seller_id`
+* `product_id` references products
 
 ## `cart_product`
 | column name | data type | details                        |
@@ -52,6 +51,6 @@
 | `updated_at`| datetime  | not null                       |
 | `product_id`| integer   | not null, indexed, foreign key |
 
-* index on user_id
-* index product_id
-* product_id references products
+* index on `user_id`
+* index `product_id`
+* `product_id` references products
