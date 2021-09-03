@@ -11,9 +11,9 @@
 | `created_at`     | datetime  | not null                  |
 | `updated_at`     | datetime  | not null                  |
 
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique true
+* index on `username`, unique: true
+* index on `email`, unique: true
+* index on `session_token`, unique true
 
 ## `product`
 | column name  | data type | details                        |
@@ -40,7 +40,7 @@
 | `product_id` | integer   | not null, indexed, foreign key |
 
 * index on `seller_id`
-* `product_id` references products
+* `product_id` references `products`
 
 ## `cart_product`
 | column name | data type | details                        |
@@ -53,4 +53,4 @@
 
 * index on `user_id`
 * index `product_id`
-* `product_id` references products
+* `product_id` references `products`
