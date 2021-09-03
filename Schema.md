@@ -40,7 +40,7 @@
 | `updated_at` | datetime  | not null                       |
 | `product_id` | integer   | not null, indexed, foreign key |
 
-* index on `seller_id`
+* index on `product_id`
 * `product_id` references `products`
 
 ## `cart_product`
