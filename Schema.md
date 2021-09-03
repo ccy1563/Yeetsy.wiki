@@ -1,6 +1,6 @@
 ## Postgres Database Schema
 
-## Users
+## `users`
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -15,7 +15,7 @@
 * index on email, unique: true
 * index on session_token, unique true
 
-## Product
+## `product`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -28,7 +28,7 @@
 * index on user_id
 * index product_id
 
-## Review
+## `review`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -43,7 +43,7 @@
 * buyer_id references users
 * product_id references products
 
-## Cart_product
+## `cartProduct`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
