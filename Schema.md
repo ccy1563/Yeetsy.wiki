@@ -27,6 +27,7 @@
 
 * index on `user_id`
 * index on `product_id`
+* index on `price`
 
 ## `review`
 | column name  | data type | details                        |
@@ -53,4 +54,5 @@
 
 * index on `user_id`
 * index on `product_id`
+* index on `quantity`
 * `product_id` references `products`
