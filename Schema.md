@@ -24,11 +24,9 @@
 | description | text      | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
-| seller_id   | integer   | not null, indexed, foreign key |
 
 * index on user_id
 * index product_id
-* seller_id references users
 
 ## Review
 | column name | data type | details                        |
@@ -43,6 +41,7 @@
 
 * index on seller_id
 * buyer_id references users
+* product_id references products
 
 ## Cart_product
 | column name | data type | details                        |
@@ -55,5 +54,4 @@
 
 * index on user_id
 * index product_id
-* buyer_id references users
 * product_id references products
