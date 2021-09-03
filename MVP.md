@@ -19,6 +19,7 @@
 * Users that choose add to cart will add the item to the cart where more items can be added before check out
 
 ## 5. Comments / Reviews (2 days) ##
+* Users will be able to create, read, update, and delete comments/reviews.
 * Users will be able to give a rating for a product they purchased as well as provide a more detailed review below the rating
 * Users must be logged in
 
