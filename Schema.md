@@ -53,5 +53,4 @@
 
 * index on `user_id`
 * index on `product_id`
-* index on `quantity`
 * `product_id` references `products`
