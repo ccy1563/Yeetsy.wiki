@@ -1,5 +1,5 @@
 ## `HTML`
-* `GET /StaticPagesController#root`
+* `GET /` `StaticPagesController#root`
 
 ## `Users`
 * `GET /api/users` - returns the user information when searched
