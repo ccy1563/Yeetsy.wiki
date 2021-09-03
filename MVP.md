@@ -6,20 +6,28 @@
 ## 2. Authentication (2 days) ##
 * Users can sign up for new accounts, sign in to existing accounts, and log out from the current user
 * Users can use a demo login with full access to the site rather than creating a new account
-* Users cannot use certain features without logging in (selling, 5 star ratings/reviews, messages)
+* Users cannot use certain features without logging in (selling, comment/review)
 * Users can make searches of goods and sellers without logging in.
 
 ## 3. Product Listings (2 days) ##
-* Users should be able to see a selection of products that can be clicked and be led to the product page
+* Users should be able to see a selection of products 
+* Products can be clicked and redirects to the product page
+* Users can have miscellaneous options for each item as additional features on the product page such as:
+   * Dropdown for color
+   * Textarea for name of recipient
+* Users that choose buy it now will be led to the checkout
+* Users that choose add to cart will add the item to the cart where more items can be added before check out
 * Does not need to be logged in
 
 ## 4. Shopping Cart (2 days) ##
-* Users will be asked to log in if not logged in during checkout
-* Users that choose buy it now will be led to the checkout
-* Users that choose add to cart will add the item to the cart where more items can be added before check out
+* Products can be added to shopping cart regardless of login status
+* Users will be asked to sign up or log in if not logged in during checkout
+* Users can change quantity of item using the dropdown
+* User can remove items using the link
 
 ## 5. Comments / Reviews (2 days) ##
-* Users will be able to create, read, update, and delete comments/reviews.
+* Users will be able to create, read, update comments/reviews (cannot delete comment/reviews)
+* Comments/reviews will appear in the product's show page
 * Users will be able to give a rating for a product they purchased as well as provide a more detailed review below the rating
 * Users must be logged in
 
@@ -33,4 +41,11 @@
 
 ## Bonus ##
 * Categories
+   * Multiple different categories are listed as columns in the header as links
+   * Hovering over categories should display dropdown menu listing sub-categories
+   * Clicking sub-category should redirect to the category page
 * Favorites
+   * Favorite button should appear as a heart icon next to the search bar in the header
+   * Clicking it should redirect to the favorite page
+   * Every product page should have the heart favorite icon in the upper right corner of the product image
+      * the icon appears when the picture is hovered over in both index and show pages
