@@ -52,5 +52,6 @@
 | `product_id`| integer   | not null, indexed, foreign key |
 
 * index on `user_id`
-* index `product_id`
+* index on `product_id`
+* index on `quantity`
 * `product_id` references `products`
