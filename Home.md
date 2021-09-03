@@ -1,4 +1,4 @@
-Welcome to the Yeetsy wiki!
+Welcome to the [Yeetsy](https://github.com/ccy1563/Metssy/wiki/)wiki!
 
 + [MVP List](https://github.com/ccy1563/Metssy/wiki/MVP)
 + [Schema List](https://github.com/ccy1563/Metssy/wiki/Schema)
