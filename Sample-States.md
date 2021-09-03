@@ -103,17 +103,17 @@
             buyerId: 2,
             productId: 2,
          }
-      }
-	session: {
-		currentUser: 1
-	},
-	ui: {
-		modalOpen: true
-	},
+      },
+      session: {
+	   currentUser: 1
+      },
+      ui: {
+	   modalOpen: true
+      },
 	errors: {
-		login: [Invalid credentials],
-                reviewSubmit: [Invalid review]
-	}
+	   login: [Invalid credentials],
+           reviewSubmit: [Invalid review]
+      }
    }
 }
 ```
