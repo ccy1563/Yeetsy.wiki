@@ -22,7 +22,7 @@
 * `DELETE /api/reviews/:id` - deletes a specific review
 
 ## `Cart_Products`
-* `GET /api/cart_products/:id` - returns a specific product from cart
 * `GET /api/cart_products` - returns all products in cart
 * `POST /api/cart_products` - adds product to cart
 * `DELETE /api/cart_products/:id` - remove product from cart
+* `PATCH /api/cart_products/:id` - edit products in cart
