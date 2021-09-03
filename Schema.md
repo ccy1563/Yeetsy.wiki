@@ -43,7 +43,7 @@
 * buyer_id references users
 * product_id references products
 
-## `cartProduct`
+## `cart_product`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
