@@ -34,6 +34,7 @@
 
 ## 6. Search (2 days) ##
 * Users can search for sellers by their username
+* Users can search for products
 * The current string and results for other users or goods display in search suggestions
 * Clicking the search string or pressing enter takes you to a search landing page with sections for matching users and goods
 * Does not need to be logged in
