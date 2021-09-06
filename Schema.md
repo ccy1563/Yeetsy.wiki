@@ -25,8 +25,6 @@
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
-* index on `price`
-
 ## `review`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
