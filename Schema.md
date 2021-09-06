@@ -25,8 +25,6 @@
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
-* index on `user_id`
-* index on `product_id`
 * index on `price`
 
 ## `review`
